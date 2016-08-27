@@ -14,5 +14,6 @@ Generic WPF application
     * encrypt passwords
 * Configure database connection
     * support of databases in a file or on a SQL server
+* Customisable icons
 * Example project "Frontend.App" is based on top of generic "Backend" and "Frontend.WPF" projects
 
