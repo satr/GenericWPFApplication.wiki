@@ -10,6 +10,7 @@ Generic WPF application
     * specifying email address or select a contact from the contact list
 * Settings are stored in a file
     * support of versioning - seamless upgrade to new versions without loosing settings
+    * individual for each user of the computer
     * encrypt passwords
 * Configure database connection
     * support of databases in a file or on a SQL server
