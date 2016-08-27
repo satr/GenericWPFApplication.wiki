@@ -8,6 +8,7 @@ Generic WPF application
 * Send emails 
     * with attached documents
     * specifying email address or select a contact from the contact list
+    * supports transfer over SSL/TSL protocols
 * Settings are stored in a file
     * support of versioning - seamless upgrade to new versions without loosing settings
     * individual for each user of the computer
