@@ -2,7 +2,7 @@ Generic WPF application
 ## Features
 * Data stored with EntityFramework data provider
 * Add/edit/delete entities and save them to a database
-* Extendable list of entities and their businessen and frontend
+* Extendable list of entities and their business and frontend
 * Scan documents with [WIA](https://msdn.microsoft.com/en-us/library/windows/desktop/ms630368(v=vs.85).aspx) (Windows Image Acquisition is the still image acquisition platform)
 * Save scanned documents to a database
 * Send emails 
